@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-04-05T09:11:40.006Z",
+    "step": "generateForm206",
+    "stepName": "יצירת טופס 206",
+    "model": "gemini-2.5-flash",
+    "inputTokens": 7309,
+    "outputTokens": 3883,
+    "totalTokens": 11192,
+    "costUSD": 0.003426,
+    "id": 1775380300096
+  }
+]
